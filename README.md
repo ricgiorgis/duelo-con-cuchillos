@@ -126,3 +126,10 @@ Los pasos son los mismos de la sección en inglés: plugin de Claude Code, copia
 The idea of making agents compete comes from [arena-skill](https://github.com/Jakeschincariol/arena-skill). This is an independent redesign (shared research, cross-model duelists, several blind judges, a rubric that puts usefulness first), and no code was taken from it.
 
 MIT License © 2026 Rik Giorgis
+
+
+## Gemini y Grok / Gemini and Grok
+
+- [Gemini Gem prompt](gemini/duelo-a-muerte/GEM.txt): use in a dedicated Gem or attach in a private conversation. [CLI skill](gemini/duelo-a-muerte/SKILL.md) uses the same local controller; keep outside automatically discovered folders if manual-only is required.
+- [Grok portable prompt](grok/duelo-a-muerte/PROMPT.md): paste into a private chat or compatible project context. Do not assume native skill installation, independent subagents or model choice.
+- Ambas versiones distinguen modo completo, esfuerzo, manual independiente y solo; no prometen 31 llamadas si el entorno no puede ejecutarlas. El usuario debe invocar y aprobar el modo; no se ejecuta automáticamente.
